@@ -1,0 +1,5 @@
+/* Tailwind base import placeholder if you prefer a separate file.
+   Currently index.css already includes @tailwind directives. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
